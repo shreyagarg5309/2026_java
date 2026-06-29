@@ -4,12 +4,12 @@ public class Basic3 {
     public static void main(String[] args) {
 
         //SQUARE FUNCTION
-        /*System.out.print("Enter the no: ");
+        System.out.print("Enter the no: ");
         Scanner num = new Scanner(System.in);
         double num1 = num.nextDouble();
         
         System.out.print("The square of entered no is: ");
-        System.out.print(num1 * num1);*/
+        System.out.print(num1 * num1);
 
         //SUM
         System.out.print("Enter the 1st no: ");
