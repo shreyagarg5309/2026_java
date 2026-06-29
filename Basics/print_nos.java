@@ -2,7 +2,7 @@ import java.util.Scanner; // for user input
 
 public class print_nos {
     public static void main(String[] args) {
-        /*System.out.println(69+1); // treats as nos
+        System.out.println(69+1); // treats as nos
         System.out.println("69+1"); // treats as string
 
         // VARIABLES
@@ -10,7 +10,7 @@ public class print_nos {
         int a; // declaration
         a = 7; // initialization
         a += 1;
-        System.out.print(a);*/
+        System.out.print(a);
 
         //USER INPUT
 
